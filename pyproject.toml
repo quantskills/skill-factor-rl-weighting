@@ -1,0 +1,10 @@
+[project]
+name = "factor-rl-weighting"
+version = "0.3.0"
+requires-python = ">=3.11"
+license = { text = "GPL-3.0-only" }
+dependencies = ["numpy==1.26.4", "pandas==2.2.3", "matplotlib==3.10.8", "pyarrow==24.0.0", "torch==2.13.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

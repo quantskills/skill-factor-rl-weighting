@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+outputs/
+data/
+*.pt
+!assets/demo_pretrained.pt

@@ -1,0 +1,4 @@
+interface:
+  display_name: "多因子强化学习权重优化"
+  short_description: "用可复现 PPO 动态调整因子权重，并与三种静态方案比较"
+  default_prompt: "Use $factor-rl-weighting to train and evaluate dynamic factor weights on my historical factor panel."
